@@ -4,5 +4,5 @@ test_cases:
     PATHFINDER_ODO: 98603
   response: 76306620E0101812B
 - expected_values:
-    PATHFINDER_ODO: 98619
-  response: 76306620E0101813B
+    PATHFINDER_ODO: 98622
+  response: 76306620E0101813E
