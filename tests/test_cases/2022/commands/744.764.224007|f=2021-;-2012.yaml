@@ -8,4 +8,7 @@ test_cases:
   response: '7640762400780201400'
 - expected_values:
     PATHFINDER_AC_STATUS: 129
+  response: '7640762400781001400'
+- expected_values:
+    PATHFINDER_AC_STATUS: 129
   response: '7640762400781201400'
