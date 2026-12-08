@@ -4,6 +4,9 @@ test_cases:
     PATHFINDER_AC_STATUS: 0
   response: '7640762400700000000'
 - expected_values:
+    PATHFINDER_AC_STATUS: 0
+  response: '7640762400700400000'
+- expected_values:
     PATHFINDER_AC_STATUS: 1
   response: '7640762400701201400'
 - expected_values:
