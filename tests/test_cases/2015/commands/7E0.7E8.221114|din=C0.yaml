@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.221114|din=C0
+test_cases:
+- expected_values:
+    PATHFINDER_FLI_1114: 12.94118
+  response: '7E80462111421'
+- expected_values:
+    PATHFINDER_FLI_1114: 28.23529
+  response: '7E80462111448'
