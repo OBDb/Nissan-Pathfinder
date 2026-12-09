@@ -1,0 +1,11 @@
+command_id: 740.760.221102|fc=1
+test_cases:
+- expected_values:
+    PATHFINDER_ABS_FL_VSS: 0
+  response: '7600462110200'
+- expected_values:
+    PATHFINDER_ABS_FL_VSS: 32
+  response: '7600462110220'
+- expected_values:
+    PATHFINDER_ABS_FL_VSS: 64
+  response: '7600462110240'

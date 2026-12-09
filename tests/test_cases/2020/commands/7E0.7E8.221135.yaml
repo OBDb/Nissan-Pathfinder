@@ -1,0 +1,20 @@
+command_id: 7E0.7E8.221135
+test_cases:
+- expected_values:
+    PATHFINDER_CAM_ADV_ANG: 1
+  response: '7E80462113582'
+- expected_values:
+    PATHFINDER_CAM_ADV_ANG: 1.5
+  response: '7E80462113583'
+- expected_values:
+    PATHFINDER_CAM_ADV_ANG: 2
+  response: '7E80462113584'
+- expected_values:
+    PATHFINDER_CAM_ADV_ANG: 2.5
+  response: '7E80462113585'
+- expected_values:
+    PATHFINDER_CAM_ADV_ANG: 3
+  response: '7E80462113586'
+- expected_values:
+    PATHFINDER_CAM_ADV_ANG: 7.5
+  response: 7E8046211358F
