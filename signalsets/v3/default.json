@@ -455,7 +455,7 @@
   "signals": [
     {"id": "PATHFINDER_TCM_SEL_SOL_MON", "path": "Transmission", "fmt": { "len": 8, "max": 0.255, "div": 1000, "unit": "amps" }, "name": "Select solenoid monitor current"}
   ]},
-{ "hdr": "DA2D", "rax": "2D", "din": "03", "cmd": {"22": "0100"}, "freq": 0.25, "dbgfilter": { "to": 2025, "from": 2027 },
+{ "hdr": "DA2D", "rax": "2D", "din": "03", "cmd": {"22": "0100"}, "freq": 0.25, "dbgfilter": { "to": 2021, "years": [2023, 2024, 2025], "from": 2027 },
   "signals": [
     {"id": "PATHFINDER_STEER_ANG_DA2D", "path": "Engine", "fmt": { "len": 16, "max": 3276, "min": -3276, "div": 10, "add": -3276.7, "unit": "degrees" }, "name": "Steering angle"}
   ]},
@@ -475,7 +475,7 @@
   "signals": [
     {"id": "PATHFINDER_RR_WHL_SPD", "path": "Tires", "fmt": { "len": 16, "max": 655, "div": 100, "unit": "kilometersPerHour" }, "name": "Rear right wheel speed"}
   ]},
-{ "hdr": "DA2D", "rax": "2D", "din": "03", "cmd": {"22": "4B0E"}, "freq": 0.25, "dbgfilter": { "to": 2025, "from": 2027 },
+{ "hdr": "DA2D", "rax": "2D", "din": "03", "cmd": {"22": "4B0E"}, "freq": 0.25, "dbgfilter": { "to": 2021, "years": [2023, 2024, 2025], "from": 2027 },
   "signals": [
     {"id": "PATHFINDER_MAIN_BRAKE_CYL_P", "path": "Control", "fmt": { "len": 8, "max": 255, "unit": "bars" }, "name": "Main brake cylinder pressure"}
   ]}

@@ -1,0 +1,14 @@
+command_id: DA2D.2D.220100|din=03
+test_cases:
+- expected_values:
+    PATHFINDER_STEER_ANG_DA2D: -55.5
+  response: 18DAF12D056201007DD4
+- expected_values:
+    PATHFINDER_STEER_ANG_DA2D: 0
+  response: 18DAF12D056201007FFF
+- expected_values:
+    PATHFINDER_STEER_ANG_DA2D: 0.1
+  response: 18DAF12D056201008000
+- expected_values:
+    PATHFINDER_STEER_ANG_DA2D: 3276
+  response: 18DAF12D05620100FFFF
