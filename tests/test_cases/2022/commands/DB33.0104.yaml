@@ -6,15 +6,10 @@ test_cases:
     18DAF1150341041B
     18DAF1180341041B
 - expected_values:
-    LOAD_PCT: 92.94118
+    LOAD_PCT: 94.11765
   response: |-
-    18DAF115034104E5
-    18DAF118034104ED
-- expected_values:
-    LOAD_PCT: 83.92157
-  response: |-
-    18DAF115034104EE
-    18DAF118034104D6
+    18DAF115034104F7
+    18DAF118034104F0
 - expected_values:
     LOAD_PCT: 25.09804
   response: |-
