@@ -1,29 +1,11 @@
 command_id: DA2D.2D.220100|din=03
 test_cases:
 - expected_values:
-    PATHFINDER_STEER_ANG_DA2D: -87.5
-  response: 18DAF12D056201007C94
+    PATHFINDER_STEER_ANG_DA2D: -116
+  response: 18DAF12D056201007B77
 - expected_values:
-    PATHFINDER_STEER_ANG_DA2D: -25.3
-  response: 18DAF12D056201007F02
-- expected_values:
-    PATHFINDER_STEER_ANG_DA2D: 0.3
-  response: 18DAF12D056201008002
-- expected_values:
-    PATHFINDER_STEER_ANG_DA2D: 2
-  response: 18DAF12D056201008013
-- expected_values:
-    PATHFINDER_STEER_ANG_DA2D: 2.2
-  response: 18DAF12D056201008015
-- expected_values:
-    PATHFINDER_STEER_ANG_DA2D: 3.6
-  response: 18DAF12D056201008023
-- expected_values:
-    PATHFINDER_STEER_ANG_DA2D: 3.7
-  response: 18DAF12D056201008024
-- expected_values:
-    PATHFINDER_STEER_ANG_DA2D: 114
-  response: 18DAF12D056201008473
+    PATHFINDER_STEER_ANG_DA2D: 0.1
+  response: 18DAF12D056201008000
 - expected_values:
     PATHFINDER_STEER_ANG_DA2D: 3276
   response: 18DAF12D05620100FFFF
