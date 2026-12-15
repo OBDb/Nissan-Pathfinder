@@ -1,10 +1,10 @@
 command_id: DB33.0104
 test_cases:
 - expected_values:
-    LOAD_PCT: 10.58824
+    LOAD_PCT: 10.19608
   response: |-
-    18DAF1150341041B
-    18DAF1180341041B
+    18DAF1150341041A
+    18DAF1180341041A
 - expected_values:
     LOAD_PCT: 94.11765
   response: |-
