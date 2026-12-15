@@ -7,5 +7,5 @@ test_cases:
     PATHFINDER_ODO: 511
   response: 76306620E010001FF
 - expected_values:
-    PATHFINDER_ODO: 3072
-  response: 76306620E01000C00
+    PATHFINDER_ODO: 3352
+  response: 76306620E01000D18
