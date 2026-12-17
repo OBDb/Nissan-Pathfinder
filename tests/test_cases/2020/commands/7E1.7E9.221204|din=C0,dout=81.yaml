@@ -7,5 +7,5 @@ test_cases:
     PATHFINDER_TCM_RPM: 2303
   response: 7E90562120408FF
 - expected_values:
-    PATHFINDER_TCM_RPM: 5453
-  response: 7E905621204154D
+    PATHFINDER_TCM_RPM: 5437
+  response: 7E905621204153D
