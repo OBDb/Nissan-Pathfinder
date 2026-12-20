@@ -33,10 +33,10 @@ test_cases:
     CLR_DIST: 3093
   response: 18DAF1150441310C15
 - expected_values:
-    CLR_DIST: 3184
+    CLR_DIST: 3216
   response: |-
-    18DAF1150441310C37
-    18DAF1180441310C70
+    18DAF1150441310C56
+    18DAF1180441310C90
 - expected_values:
     CLR_DIST: 170
   response: |-
