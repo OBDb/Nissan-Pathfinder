@@ -1,17 +1,30 @@
 command_id: DB33.011F
 test_cases:
 - expected_values:
-    RUNTM: 715
+    RUNTM: 40
   response: |-
-    18DAF11504411F02BD
-    18DAF11804411F02CB
+    18DAF11504411F0029
+    18DAF11804411F0028
 - expected_values:
-    RUNTM: 885
+    RUNTM: 269
   response: |-
-    18DAF11504411F0363
-    18DAF11804411F0375
+    18DAF11504411F0109
+    18DAF11804411F010D
 - expected_values:
-    RUNTM: 1162
+    RUNTM: 768
   response: |-
-    18DAF11504411F0492
-    18DAF11804411F048A
+    18DAF11504411F02F1
+    18DAF11804411F0300
+- expected_values:
+    RUNTM: 1317
+  response: |-
+    18DAF11504411F050A
+    18DAF11804411F0525
+- expected_values:
+    RUNTM: 1476
+  response: |-
+    18DAF11504411F05A5
+    18DAF11804411F05C4
+- expected_values:
+    RUNTM: 1477
+  response: 18DAF11504411F05C5
