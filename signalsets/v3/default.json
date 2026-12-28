@@ -229,7 +229,7 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "din": "C0", "cmd": {"22": "122A"}, "freq": 5, "dbgfilter": { "to": 2014, "years": [2016, 2017, 2018, 2019], "from": 2021 },
   "signals": [
-    {"id": "PATHFINDER_CRUISE_SET_VSS", "path": "Movement", "fmt": { "len": 16, "max": 3686.34375, "mul": 9, "div": 160, "unit": "kilometersPerHour" }, "name": "Cruise control set speed"}
+    {"id": "PATHFINDER_CRUISE_SET_VSS", "path": "Movement", "fmt": { "len": 16, "max": 3686.3438, "mul": 9, "div": 160, "unit": "kilometersPerHour" }, "name": "Cruise control set speed"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "din": "C0", "dout": "81", "cmd": {"22": "122B"}, "freq": 30, "dbgfilter": { "to": 2014, "years": [2016, 2017, 2018, 2019], "from": 2021 },
   "signals": [
