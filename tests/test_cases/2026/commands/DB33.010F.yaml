@@ -7,6 +7,9 @@ test_cases:
     18DAF11803410F2F
 - expected_values:
     IAT: 24
+  response: 18DAF11503410F40
+- expected_values:
+    IAT: 24
   response: |-
     18DAF11503410F40
     18DAF11803410F40
