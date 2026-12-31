@@ -12,25 +12,20 @@ test_cases:
     RPM: 162.5
   response: 18DAF11504410C028A
 - expected_values:
-    RPM: 1059.25
+    RPM: 1021.75
   response: |-
-    18DAF11504410C0ABE
-    18DAF11804410C108D
+    18DAF11504410C0F3C
+    18DAF11804410C0FF7
 - expected_values:
-    RPM: 1020.25
+    RPM: 1823.25
   response: |-
-    18DAF11504410C0FD2
-    18DAF11804410C0FF1
+    18DAF11504410C19FA
+    18DAF11804410C1C7D
 - expected_values:
-    RPM: 1140.5
+    RPM: 2237.5
   response: |-
-    18DAF11504410C11F8
-    18DAF11804410C11D2
-- expected_values:
-    RPM: 1937.5
-  response: |-
-    18DAF11504410C1E78
-    18DAF11804410C1E46
+    18DAF11504410C27A6
+    18DAF11804410C22F6
 - expected_values:
     RPM: 1150
   response: |-

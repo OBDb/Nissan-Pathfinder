@@ -11,10 +11,10 @@ test_cases:
     18DAF11504411F00FF
     18DAF11804411F0103
 - expected_values:
-    RUNTM: 269
+    RUNTM: 784
   response: |-
-    18DAF11504411F0109
-    18DAF11804411F010D
+    18DAF11504411F0301
+    18DAF11804411F0310
 - expected_values:
     RUNTM: 1317
   response: |-
